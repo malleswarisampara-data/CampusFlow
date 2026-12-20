@@ -25,6 +25,5 @@ Then upload the **contents** of `build/web` to Netlify Drop.
 
 ## Explore CampusFlow here:
 
-Live Website: https://your-campusflow-link.netlify.app
-
+Live Website: https://unique-mandazi-c3d9d0.netlify.app/
 The supplied frontend uses its existing local seeded demo data; the included Python backend is provided separately and is not automatically connected to the Flutter UI.
