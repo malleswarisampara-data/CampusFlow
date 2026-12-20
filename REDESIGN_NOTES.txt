@@ -1,0 +1,25 @@
+CampusFlow — Vintage Wooden College Edition
+
+Design direction:
+- Heritage university/library look inspired by walnut wood, parchment paper, burgundy leather, and antique brass.
+- Warm parchment content backgrounds and a dark walnut sidebar.
+- Burgundy primary actions and antique-gold accents.
+- Georgia serif typography for a classic academic character.
+- Existing student-management pages, seeded student data, navigation, and campus floating background are retained from the source project.
+
+Run locally:
+1. Install Flutter (3.22+).
+2. In this folder, run: flutter pub get
+3. Run: flutter run -d chrome
+4. For a web deployment build: flutter build web --release
+5. Upload the contents of build/web to Netlify Drop.
+
+Note: this is a Flutter project. Do not upload the whole source folder to Netlify Drop; upload build/web after a successful Flutter web build.
+
+CERTIFICATE TRACKER UPDATE
+- Added Certificates to the navigation sidebar.
+- Includes department-wide and individual-student views.
+- Tracks SSC, Intermediate, Aadhaar, Transfer, Bonafide, Caste, and Income certificates.
+- Statuses: Not Submitted, Submitted, Pending verification, Verified.
+- Includes search, year/branch/status filters, and summary counts.
+- Status changes are shared across both views for the current running session. Persisting changes across refresh/restart requires database integration.

@@ -1,0 +1,18 @@
+CampusFlow — Netlify deployment package
+
+This is a Flutter source project configured for Netlify's Git-connected build.
+
+Recommended:
+1. Upload/commit the contents of this folder to a GitHub repository.
+2. In Netlify, choose Add new site / Import an existing project.
+3. Connect the repository and select the project root (CampusFlow_Premium if you uploaded its parent folder).
+4. Build command: bash scripts/netlify-build.sh
+5. Publish directory: build/web
+6. Deploy.
+
+The included netlify.toml already sets these values. The build script installs Flutter stable in Netlify's Linux build environment, then runs `flutter pub get` and `flutter build web --release`.
+
+Important:
+- Do not drag this source ZIP directly into Netlify Drop. Netlify Drop needs compiled static files (the contents of build/web), not Dart/Flutter source.
+- This package has a Python backend folder, but Netlify static hosting does not run `backend/main.py` as a persistent Python server. If the Flutter UI calls that backend, deploy the backend separately to a Python hosting service and configure the app's API URL.
+- Build/deployment has not been executed from this environment; verify the first Netlify build log and fix any dependency or API configuration errors it reports.
