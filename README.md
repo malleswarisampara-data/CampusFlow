@@ -1,6 +1,7 @@
-# CampusFlow — Vintage Wooden College Edition
+# CampusFlow
+## Introduction
 
-A Flutter student management interface restyled with a heritage university aesthetic: walnut brown, parchment cream, burgundy, antique gold, and classic serif typography.
+CampusFlow is a simple and user-friendly campus management platform designed to bring students, faculty, and administrators together. It makes campus information, announcements, events, and academic updates easily accessible in one place.
 
 ## Included
 - Flutter frontend in `lib/main.dart`
